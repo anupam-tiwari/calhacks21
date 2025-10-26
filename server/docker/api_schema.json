@@ -1,0 +1,83 @@
+[
+  {
+    "taskid": 1761491550333,
+    "name": "get cash pricr this years calhacks ",
+    "task_endpoint": "cal",
+    "method": "GET",
+    "url": "https://live.calhacks.io/prizes",
+    "workflow_description": "get cash pricr this years calhacks ",
+    "generated_workflow": "1. Open browser and navigate to https://live.calhacks.io/prizes\n2. Click on \"Get Cash Prize\" button\n3. Verify eligibility criteria and confirm participation\n4. Submit form to claim prize"
+  },
+  {
+    "taskid": 1761491796872,
+    "name": "get this years prizes of calhacks: ",
+    "task_endpoint": "prizes",
+    "method": "GET",
+    "url": "https://live.calhacks.io/prizes",
+    "workflow_description": "get this years prizes of calhacks: ",
+    "generated_workflow": "1. Navigate to live.calhacks.io.\n2. Click on \"Prizes\" under the main menu.\n3. Filter prizes by current year.\n4. Extract prize details from the filtered list."
+  },
+  {
+    "taskid": 1761492361082,
+    "name": "get all the prizes for cal hacks ",
+    "task_endpoint": "prize",
+    "method": "GET",
+    "url": "https://live.calhacks.io/",
+    "workflow_description": "get all the prizes for cal hacks ",
+    "generated_workflow": "1. Navigate to https://live.calhacks.io/.\n2. Click on 'Leaderboard' or 'Prizes' tab.\n3. Select the required category or hackathon.\n4. Extract prize details from the page."
+  },
+  {
+    "taskid": 1761492657780,
+    "name": "get the top prize from calhacks: ",
+    "task_endpoint": "top_prize",
+    "method": "GET",
+    "url": "https://live.calhacks.io/",
+    "workflow_description": "get the top prize from calhacks: ",
+    "generated_workflow": "1. Navigate to https://live.calhacks.io/\n2. Click on 'Leaderboard' tab\n3. Extract top prize information\n4. Log prize details for later use"
+  },
+  {
+    "taskid": 1761492924896,
+    "name": "get top prize from this years calhacks: ",
+    "task_endpoint": "top_prize",
+    "method": "GET",
+    "url": "https://live.calhacks.io/prizes",
+    "workflow_description": "get top prize from this years calhacks: ",
+    "generated_workflow": "1. Navigate to https://live.calhacks.io/prizes.\n2. Click on \"This Year's Prizes\" section.\n3. Identify the top prize.\n4. Click on \"Claim\" or \"View Details\" to access the top prize information."
+  },
+  {
+    "taskid": 1761494340768,
+    "name": "I WAN TO GET ALL THE PRIZES OF CALHACKS THIS YEAR ",
+    "task_endpoint": "prize",
+    "method": "GET",
+    "url": "https://live.calhacks.io/prizes",
+    "workflow_description": "I WAN TO GET ALL THE PRIZES OF CALHACKS THIS YEAR ",
+    "generated_workflow": "1. Navigate to https://live.calhacks.io/prizes.\n2. Click on the page to load the prizes information.\n3. Extract all prizes from the page content.\n4. Store the extracted prizes for further processing."
+  },
+  {
+    "taskid": 1761495192182,
+    "name": "i want to get prizes of cal hacks this year:",
+    "task_endpoint": "prize",
+    "method": "GET",
+    "url": "https://live.calhacks.io/prizes",
+    "workflow_description": "i want to get prizes of cal hacks this year:",
+    "generated_workflow": "1. Navigate to https://live.calhacks.io/prizes\n2. Wait for the webpage to load\n3. Extract prize information using HTML parsing\n4. Return the extracted prize data"
+  },
+  {
+    "taskid": 1761497118190,
+    "name": "get me prizes for this cal hacks ",
+    "task_endpoint": "prize",
+    "method": "GET",
+    "url": "https://live.calhacks.io/prizes",
+    "workflow_description": "get me prizes for this cal hacks ",
+    "generated_workflow": "1. Navigate to https://live.calhacks.io/prizes.\n2. Click on \"Prizes\" tab.\n3. Click on prize links to view details.\n4. Note down prize information."
+  },
+  {
+    "taskid": 1761497359198,
+    "name": "get calhacks prizes ",
+    "task_endpoint": "prize",
+    "method": "GET",
+    "url": "https://live.calhacks.io/prizes",
+    "workflow_description": "get calhacks prizes ",
+    "generated_workflow": "1. Navigate to https://live.calhacks.io/prizes.\n2. Identify the prizes section on the webpage.\n3. Click on the prize link to view details.\n4. Extract and store the prize information."
+  }
+]
